@@ -1,0 +1,10 @@
+{
+  "01_growth": "Nippon India Large Cap Fund ends with the highest wealth at INR 43,806.94. All lines include the same initial investment before the first return; fees are reflected in NAVs, but investor taxes and exit loads are excluded.",
+  "02_cagr": "Nippon India Large Cap Fund has the highest cagr (15.919 % per year). CAGR compounds realised monthly returns and is not a forecast.",
+  "03_volatility": "Nippon India Large Cap Fund has the highest annual volatility (17.695 % per year). Volatility measures return dispersion; the square-root-of-time scaling is a convention and may be affected by serial dependence.",
+  "04_sharpe": "Canara Robeco Large Cap Fund has the highest sharpe (0.694 ratio). Sharpe uses mean monthly excess return divided by its sample standard deviation, multiplied by the square root of twelve.",
+  "07_drawdown": "Axis Large Cap Fund has the highest max drawdown (-19.189 %). Values closer to zero indicate smaller losses from prior peaks; monthly sampling can understate intramonth losses.",
+  "05_risk_return": "The benchmark has 16.12% annualised volatility and 13.73% CAGR. Higher plotted return alone does not establish alpha because the funds have different market and style exposures.",
+  "06_correlation": "The average pairwise monthly return correlation is 0.960. Strong correlation limits diversification within this large-cap sample and also makes independence-based false-positive probabilities inappropriate.",
+  "08_calendar": "The heatmap includes 10 complete calendar years. Annual returns are products of monthly gross returns; variations across years help reveal why full-period rankings may not persist."
+}

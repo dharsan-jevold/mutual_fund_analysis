@@ -1,0 +1,1819 @@
+
+SBI Large Cap Fund - Direct Plan - Growth | CAPM
+excess_return = (-0.00018313) + (0.89362250)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.834
+Model:                            OLS   Adj. R-squared:                  0.833
+Method:                 Least Squares   F-statistic:                     593.0
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.65e-48
+Time:                        01:17:05   Log-Likelihood:                 306.88
+No. Observations:                 120   AIC:                            -609.8
+Df Residuals:                     118   BIC:                            -604.2
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0002      0.002     -0.104      0.917      -0.004       0.003
+MKT            0.8936      0.037     24.352      0.000       0.821       0.966
+==============================================================================
+Omnibus:                       11.847   Durbin-Watson:                   1.938
+Prob(Omnibus):                  0.003   Jarque-Bera (JB):               31.476
+Skew:                           0.159   Prob(JB):                     1.46e-07
+Kurtosis:                       5.489   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.834
+Model:                            OLS   Adj. R-squared:                  0.833
+Method:                 Least Squares   F-statistic:                     163.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.10e-24
+Time:                        01:17:05   Log-Likelihood:                 306.88
+No. Observations:                 120   AIC:                            -609.8
+Df Residuals:                     118   BIC:                            -604.2
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0002      0.002     -0.090      0.929      -0.004       0.004
+MKT            0.8936      0.070     12.784      0.000       0.755       1.032
+==============================================================================
+Omnibus:                       11.847   Durbin-Watson:                   1.938
+Prob(Omnibus):                  0.003   Jarque-Bera (JB):               31.476
+Skew:                           0.159   Prob(JB):                     1.46e-07
+Kurtosis:                       5.489   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+SBI Large Cap Fund - Direct Plan - Growth | TM
+excess_return = (0.00151422) + (0.88466149)*MKT + (-0.70928547)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.838
+Model:                            OLS   Adj. R-squared:                  0.835
+Method:                 Least Squares   F-statistic:                     302.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.79e-47
+Time:                        01:17:05   Log-Likelihood:                 308.31
+No. Observations:                 120   AIC:                            -610.6
+Df Residuals:                     117   BIC:                            -602.3
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0015      0.002      0.753      0.453      -0.002       0.005
+MKT             0.8847      0.037     24.038      0.000       0.812       0.958
+MKT_squared    -0.7093      0.422     -1.683      0.095      -1.544       0.126
+==============================================================================
+Omnibus:                       14.206   Durbin-Watson:                   2.001
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               25.405
+Skew:                           0.503   Prob(JB):                     3.04e-06
+Kurtosis:                       5.017   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.838
+Model:                            OLS   Adj. R-squared:                  0.835
+Method:                 Least Squares   F-statistic:                     142.3
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.69e-32
+Time:                        01:17:05   Log-Likelihood:                 308.31
+No. Observations:                 120   AIC:                            -610.6
+Df Residuals:                     117   BIC:                            -602.3
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0015      0.002      0.895      0.373      -0.002       0.005
+MKT             0.8847      0.058     15.234      0.000       0.770       1.000
+MKT_squared    -0.7093      0.617     -1.150      0.252      -1.930       0.512
+==============================================================================
+Omnibus:                       14.206   Durbin-Watson:                   2.001
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               25.405
+Skew:                           0.503   Prob(JB):                     3.04e-06
+Kurtosis:                       5.017   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+SBI Large Cap Fund - Direct Plan - Growth | FF4
+excess_return = (0.00222584) + (0.88999285)*MKT + (-0.08353880)*SMB + (-0.03943968)*HML + (-0.22203613)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.870
+Model:                            OLS   Adj. R-squared:                  0.866
+Method:                 Least Squares   F-statistic:                     192.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.17e-50
+Time:                        01:17:05   Log-Likelihood:                 321.64
+No. Observations:                 120   AIC:                            -633.3
+Df Residuals:                     115   BIC:                            -619.3
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0022      0.002      1.323      0.188      -0.001       0.006
+MKT            0.8900      0.040     22.388      0.000       0.811       0.969
+SMB           -0.0835      0.040     -2.074      0.040      -0.163      -0.004
+HML           -0.0394      0.041     -0.970      0.334      -0.120       0.041
+WML           -0.2220      0.041     -5.410      0.000      -0.303      -0.141
+==============================================================================
+Omnibus:                        6.316   Durbin-Watson:                   2.038
+Prob(Omnibus):                  0.043   Jarque-Bera (JB):                8.476
+Skew:                           0.237   Prob(JB):                       0.0144
+Kurtosis:                       4.212   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.870
+Model:                            OLS   Adj. R-squared:                  0.866
+Method:                 Least Squares   F-statistic:                     121.9
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.09e-40
+Time:                        01:17:05   Log-Likelihood:                 321.64
+No. Observations:                 120   AIC:                            -633.3
+Df Residuals:                     115   BIC:                            -619.3
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0022      0.002      1.412      0.161      -0.001       0.005
+MKT            0.8900      0.042     21.356      0.000       0.807       0.973
+SMB           -0.0835      0.051     -1.628      0.106      -0.185       0.018
+HML           -0.0394      0.045     -0.880      0.381      -0.128       0.049
+WML           -0.2220      0.046     -4.810      0.000      -0.313      -0.131
+==============================================================================
+Omnibus:                        6.316   Durbin-Watson:                   2.038
+Prob(Omnibus):                  0.043   Jarque-Bera (JB):                8.476
+Skew:                           0.237   Prob(JB):                       0.0144
+Kurtosis:                       4.212   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+HDFC Large Cap Fund - Direct Plan - Growth Option | CAPM
+excess_return = (-0.00002952) + (0.94838795)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.801
+Model:                            OLS   Adj. R-squared:                  0.800
+Method:                 Least Squares   F-statistic:                     476.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.05e-43
+Time:                        01:17:05   Log-Likelihood:                 286.60
+No. Observations:                 120   AIC:                            -569.2
+Df Residuals:                     118   BIC:                            -563.6
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const      -2.952e-05      0.002     -0.014      0.989      -0.004       0.004
+MKT            0.9484      0.043     21.826      0.000       0.862       1.034
+==============================================================================
+Omnibus:                        1.675   Durbin-Watson:                   2.074
+Prob(Omnibus):                  0.433   Jarque-Bera (JB):                1.258
+Skew:                           0.023   Prob(JB):                        0.533
+Kurtosis:                       3.499   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.801
+Model:                            OLS   Adj. R-squared:                  0.800
+Method:                 Least Squares   F-statistic:                     195.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           8.47e-27
+Time:                        01:17:05   Log-Likelihood:                 286.60
+No. Observations:                 120   AIC:                            -569.2
+Df Residuals:                     118   BIC:                            -563.6
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const      -2.952e-05      0.002     -0.013      0.990      -0.005       0.005
+MKT            0.9484      0.068     13.982      0.000       0.814       1.083
+==============================================================================
+Omnibus:                        1.675   Durbin-Watson:                   2.074
+Prob(Omnibus):                  0.433   Jarque-Bera (JB):                1.258
+Skew:                           0.023   Prob(JB):                        0.533
+Kurtosis:                       3.499   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+HDFC Large Cap Fund - Direct Plan - Growth Option | TM
+excess_return = (0.00067158) + (0.94468656)*MKT + (-0.29297392)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.802
+Model:                            OLS   Adj. R-squared:                  0.799
+Method:                 Least Squares   F-statistic:                     237.0
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.08e-42
+Time:                        01:17:05   Log-Likelihood:                 286.77
+No. Observations:                 120   AIC:                            -567.5
+Df Residuals:                     117   BIC:                            -559.2
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0007      0.002      0.279      0.781      -0.004       0.005
+MKT             0.9447      0.044     21.451      0.000       0.857       1.032
+MKT_squared    -0.2930      0.504     -0.581      0.562      -1.292       0.706
+==============================================================================
+Omnibus:                        1.874   Durbin-Watson:                   2.106
+Prob(Omnibus):                  0.392   Jarque-Bera (JB):                1.457
+Skew:                           0.079   Prob(JB):                        0.483
+Kurtosis:                       3.516   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.802
+Model:                            OLS   Adj. R-squared:                  0.799
+Method:                 Least Squares   F-statistic:                     140.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.80e-32
+Time:                        01:17:05   Log-Likelihood:                 286.77
+No. Observations:                 120   AIC:                            -567.5
+Df Residuals:                     117   BIC:                            -559.2
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0007      0.002      0.348      0.728      -0.003       0.004
+MKT             0.9447      0.061     15.407      0.000       0.823       1.066
+MKT_squared    -0.2930      0.733     -0.400      0.690      -1.744       1.158
+==============================================================================
+Omnibus:                        1.874   Durbin-Watson:                   2.106
+Prob(Omnibus):                  0.392   Jarque-Bera (JB):                1.457
+Skew:                           0.079   Prob(JB):                        0.483
+Kurtosis:                       3.516   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+HDFC Large Cap Fund - Direct Plan - Growth Option | FF4
+excess_return = (0.00067101) + (0.90083938)*MKT + (-0.15002383)*SMB + (0.12644574)*HML + (-0.17257747)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.847
+Model:                            OLS   Adj. R-squared:                  0.842
+Method:                 Least Squares   F-statistic:                     159.1
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.63e-46
+Time:                        01:17:05   Log-Likelihood:                 302.22
+No. Observations:                 120   AIC:                            -594.4
+Df Residuals:                     115   BIC:                            -580.5
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0007      0.002      0.339      0.735      -0.003       0.005
+MKT            0.9008      0.047     19.274      0.000       0.808       0.993
+SMB           -0.1500      0.047     -3.168      0.002      -0.244      -0.056
+HML            0.1264      0.048      2.646      0.009       0.032       0.221
+WML           -0.1726      0.048     -3.577      0.001      -0.268      -0.077
+==============================================================================
+Omnibus:                        0.219   Durbin-Watson:                   2.214
+Prob(Omnibus):                  0.896   Jarque-Bera (JB):                0.249
+Skew:                          -0.099   Prob(JB):                        0.883
+Kurtosis:                       2.897   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.847
+Model:                            OLS   Adj. R-squared:                  0.842
+Method:                 Least Squares   F-statistic:                     100.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.25e-36
+Time:                        01:17:05   Log-Likelihood:                 302.22
+No. Observations:                 120   AIC:                            -594.4
+Df Residuals:                     115   BIC:                            -580.5
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0007      0.002      0.326      0.745      -0.003       0.005
+MKT            0.9008      0.054     16.723      0.000       0.794       1.008
+SMB           -0.1500      0.045     -3.325      0.001      -0.239      -0.061
+HML            0.1264      0.046      2.767      0.007       0.036       0.217
+WML           -0.1726      0.046     -3.781      0.000      -0.263      -0.082
+==============================================================================
+Omnibus:                        0.219   Durbin-Watson:                   2.214
+Prob(Omnibus):                  0.896   Jarque-Bera (JB):                0.249
+Skew:                          -0.099   Prob(JB):                        0.883
+Kurtosis:                       2.897   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth | CAPM
+excess_return = (0.00130265) + (0.87197048)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.861
+Model:                            OLS   Adj. R-squared:                  0.860
+Method:                 Least Squares   F-statistic:                     733.9
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.76e-52
+Time:                        01:17:05   Log-Likelihood:                 322.61
+No. Observations:                 120   AIC:                            -641.2
+Df Residuals:                     118   BIC:                            -635.6
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0013      0.002      0.846      0.399      -0.002       0.004
+MKT            0.8720      0.032     27.090      0.000       0.808       0.936
+==============================================================================
+Omnibus:                       12.687   Durbin-Watson:                   2.113
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               26.609
+Skew:                          -0.363   Prob(JB):                     1.67e-06
+Kurtosis:                       5.190   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.861
+Model:                            OLS   Adj. R-squared:                  0.860
+Method:                 Least Squares   F-statistic:                     168.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.76e-24
+Time:                        01:17:05   Log-Likelihood:                 322.61
+No. Observations:                 120   AIC:                            -641.2
+Df Residuals:                     118   BIC:                            -635.6
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0013      0.002      0.748      0.456      -0.002       0.005
+MKT            0.8720      0.067     12.982      0.000       0.739       1.005
+==============================================================================
+Omnibus:                       12.687   Durbin-Watson:                   2.113
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               26.609
+Skew:                          -0.363   Prob(JB):                     1.67e-06
+Kurtosis:                       5.190   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth | TM
+excess_return = (0.00313823) + (0.86227973)*MKT + (-0.76704698)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.866
+Model:                            OLS   Adj. R-squared:                  0.864
+Method:                 Least Squares   F-statistic:                     379.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.07e-52
+Time:                        01:17:05   Log-Likelihood:                 324.80
+No. Observations:                 120   AIC:                            -643.6
+Df Residuals:                     117   BIC:                            -635.2
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0031      0.002      1.789      0.076      -0.000       0.007
+MKT             0.8623      0.032     26.881      0.000       0.799       0.926
+MKT_squared    -0.7670      0.367     -2.088      0.039      -1.495      -0.039
+==============================================================================
+Omnibus:                        3.584   Durbin-Watson:                   2.185
+Prob(Omnibus):                  0.167   Jarque-Bera (JB):                3.988
+Skew:                           0.089   Prob(JB):                        0.136
+Kurtosis:                       3.875   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.866
+Model:                            OLS   Adj. R-squared:                  0.864
+Method:                 Least Squares   F-statistic:                     174.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           7.49e-36
+Time:                        01:17:05   Log-Likelihood:                 324.80
+No. Observations:                 120   AIC:                            -643.6
+Df Residuals:                     117   BIC:                            -635.2
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0031      0.001      2.395      0.018       0.001       0.006
+MKT             0.8623      0.054     15.921      0.000       0.755       0.970
+MKT_squared    -0.7670      0.575     -1.333      0.185      -1.906       0.372
+==============================================================================
+Omnibus:                        3.584   Durbin-Watson:                   2.185
+Prob(Omnibus):                  0.167   Jarque-Bera (JB):                3.988
+Skew:                           0.089   Prob(JB):                        0.136
+Kurtosis:                       3.875   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth | FF4
+excess_return = (0.00241873) + (0.85251704)*MKT + (-0.12006278)*SMB + (0.04928018)*HML + (-0.16415002)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.896
+Model:                            OLS   Adj. R-squared:                  0.892
+Method:                 Least Squares   F-statistic:                     247.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.66e-55
+Time:                        01:17:05   Log-Likelihood:                 339.76
+No. Observations:                 120   AIC:                            -669.5
+Df Residuals:                     115   BIC:                            -655.6
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0024      0.001      1.672      0.097      -0.000       0.005
+MKT            0.8525      0.034     24.940      0.000       0.785       0.920
+SMB           -0.1201      0.035     -3.467      0.001      -0.189      -0.051
+HML            0.0493      0.035      1.410      0.161      -0.020       0.119
+WML           -0.1642      0.035     -4.651      0.000      -0.234      -0.094
+==============================================================================
+Omnibus:                       20.132   Durbin-Watson:                   2.213
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               43.479
+Skew:                          -0.652   Prob(JB):                     3.62e-10
+Kurtosis:                       5.645   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.896
+Model:                            OLS   Adj. R-squared:                  0.892
+Method:                 Least Squares   F-statistic:                     152.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.43e-45
+Time:                        01:17:05   Log-Likelihood:                 339.76
+No. Observations:                 120   AIC:                            -669.5
+Df Residuals:                     115   BIC:                            -655.6
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0024      0.001      1.787      0.077      -0.000       0.005
+MKT            0.8525      0.045     19.025      0.000       0.764       0.941
+SMB           -0.1201      0.039     -3.060      0.003      -0.198      -0.042
+HML            0.0493      0.031      1.576      0.118      -0.013       0.111
+WML           -0.1642      0.038     -4.272      0.000      -0.240      -0.088
+==============================================================================
+Omnibus:                       20.132   Durbin-Watson:                   2.213
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               43.479
+Skew:                          -0.652   Prob(JB):                     3.62e-10
+Kurtosis:                       5.645   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Axis Large Cap Fund - Direct Plan - Growth Option | CAPM
+excess_return = (0.00048795) + (0.77799678)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.757
+Model:                            OLS   Adj. R-squared:                  0.755
+Method:                 Least Squares   F-statistic:                     366.9
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.18e-38
+Time:                        01:17:05   Log-Likelihood:                 294.69
+No. Observations:                 120   AIC:                            -585.4
+Df Residuals:                     118   BIC:                            -579.8
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0005      0.002      0.251      0.802      -0.003       0.004
+MKT            0.7780      0.041     19.153      0.000       0.698       0.858
+==============================================================================
+Omnibus:                        0.228   Durbin-Watson:                   1.817
+Prob(Omnibus):                  0.892   Jarque-Bera (JB):                0.180
+Skew:                           0.093   Prob(JB):                        0.914
+Kurtosis:                       2.958   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.757
+Model:                            OLS   Adj. R-squared:                  0.755
+Method:                 Least Squares   F-statistic:                     352.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.07e-37
+Time:                        01:17:05   Log-Likelihood:                 294.69
+No. Observations:                 120   AIC:                            -585.4
+Df Residuals:                     118   BIC:                            -579.8
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0005      0.002      0.229      0.819      -0.004       0.005
+MKT            0.7780      0.041     18.775      0.000       0.696       0.860
+==============================================================================
+Omnibus:                        0.228   Durbin-Watson:                   1.817
+Prob(Omnibus):                  0.892   Jarque-Bera (JB):                0.180
+Skew:                           0.093   Prob(JB):                        0.914
+Kurtosis:                       2.958   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Axis Large Cap Fund - Direct Plan - Growth Option | TM
+excess_return = (0.00198237) + (0.77010711)*MKT + (-0.62448748)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.760
+Model:                            OLS   Adj. R-squared:                  0.756
+Method:                 Least Squares   F-statistic:                     185.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.18e-37
+Time:                        01:17:05   Log-Likelihood:                 295.59
+No. Observations:                 120   AIC:                            -585.2
+Df Residuals:                     117   BIC:                            -576.8
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0020      0.002      0.886      0.377      -0.002       0.006
+MKT             0.7701      0.041     18.821      0.000       0.689       0.851
+MKT_squared    -0.6245      0.469     -1.333      0.185      -1.553       0.304
+==============================================================================
+Omnibus:                        0.670   Durbin-Watson:                   1.867
+Prob(Omnibus):                  0.715   Jarque-Bera (JB):                0.402
+Skew:                           0.132   Prob(JB):                        0.818
+Kurtosis:                       3.102   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.760
+Model:                            OLS   Adj. R-squared:                  0.756
+Method:                 Least Squares   F-statistic:                     194.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.34e-38
+Time:                        01:17:05   Log-Likelihood:                 295.59
+No. Observations:                 120   AIC:                            -585.2
+Df Residuals:                     117   BIC:                            -576.8
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0020      0.002      0.837      0.404      -0.003       0.007
+MKT             0.7701      0.042     18.368      0.000       0.687       0.853
+MKT_squared    -0.6245      0.485     -1.288      0.200      -1.585       0.336
+==============================================================================
+Omnibus:                        0.670   Durbin-Watson:                   1.867
+Prob(Omnibus):                  0.715   Jarque-Bera (JB):                0.402
+Skew:                           0.132   Prob(JB):                        0.818
+Kurtosis:                       3.102   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Axis Large Cap Fund - Direct Plan - Growth Option | FF4
+excess_return = (0.00168953) + (0.85966874)*MKT + (-0.11432528)*SMB + (-0.13436257)*HML + (-0.09599509)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.785
+Model:                            OLS   Adj. R-squared:                  0.778
+Method:                 Least Squares   F-statistic:                     105.2
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.69e-37
+Time:                        01:17:05   Log-Likelihood:                 302.25
+No. Observations:                 120   AIC:                            -594.5
+Df Residuals:                     115   BIC:                            -580.6
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0017      0.002      0.855      0.395      -0.002       0.006
+MKT            0.8597      0.047     18.399      0.000       0.767       0.952
+SMB           -0.1143      0.047     -2.415      0.017      -0.208      -0.021
+HML           -0.1344      0.048     -2.813      0.006      -0.229      -0.040
+WML           -0.0960      0.048     -1.990      0.049      -0.192      -0.000
+==============================================================================
+Omnibus:                        1.100   Durbin-Watson:                   1.825
+Prob(Omnibus):                  0.577   Jarque-Bera (JB):                0.732
+Skew:                          -0.173   Prob(JB):                        0.694
+Kurtosis:                       3.165   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.785
+Model:                            OLS   Adj. R-squared:                  0.778
+Method:                 Least Squares   F-statistic:                     97.37
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.40e-36
+Time:                        01:17:05   Log-Likelihood:                 302.25
+No. Observations:                 120   AIC:                            -594.5
+Df Residuals:                     115   BIC:                            -580.6
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0017      0.002      0.826      0.410      -0.002       0.006
+MKT            0.8597      0.046     18.882      0.000       0.769       0.950
+SMB           -0.1143      0.056     -2.045      0.043      -0.225      -0.004
+HML           -0.1344      0.050     -2.676      0.009      -0.234      -0.035
+WML           -0.0960      0.049     -1.967      0.052      -0.193       0.001
+==============================================================================
+Omnibus:                        1.100   Durbin-Watson:                   1.825
+Prob(Omnibus):                  0.577   Jarque-Bera (JB):                0.732
+Skew:                          -0.173   Prob(JB):                        0.694
+Kurtosis:                       3.165   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Nippon India Large Cap Fund - Direct Plan - Growth Option | CAPM
+excess_return = (0.00080498) + (0.97995692)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.818
+Model:                            OLS   Adj. R-squared:                  0.817
+Method:                 Least Squares   F-statistic:                     531.7
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.57e-45
+Time:                        01:17:05   Log-Likelihood:                 289.27
+No. Observations:                 120   AIC:                            -574.5
+Df Residuals:                     118   BIC:                            -569.0
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0008      0.002      0.396      0.693      -0.003       0.005
+MKT            0.9800      0.042     23.060      0.000       0.896       1.064
+==============================================================================
+Omnibus:                       23.385   Durbin-Watson:                   2.162
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               49.848
+Skew:                          -0.775   Prob(JB):                     1.50e-11
+Kurtosis:                       5.751   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.818
+Model:                            OLS   Adj. R-squared:                  0.817
+Method:                 Least Squares   F-statistic:                     180.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.57e-25
+Time:                        01:17:05   Log-Likelihood:                 289.27
+No. Observations:                 120   AIC:                            -574.5
+Df Residuals:                     118   BIC:                            -569.0
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0008      0.002      0.337      0.736      -0.004       0.006
+MKT            0.9800      0.073     13.433      0.000       0.835       1.124
+==============================================================================
+Omnibus:                       23.385   Durbin-Watson:                   2.162
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               49.848
+Skew:                          -0.775   Prob(JB):                     1.50e-11
+Kurtosis:                       5.751   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Nippon India Large Cap Fund - Direct Plan - Growth Option | TM
+excess_return = (0.00334227) + (0.96656149)*MKT + (-1.06028164)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.826
+Model:                            OLS   Adj. R-squared:                  0.823
+Method:                 Least Squares   F-statistic:                     276.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.36e-45
+Time:                        01:17:05   Log-Likelihood:                 291.68
+No. Observations:                 120   AIC:                            -577.4
+Df Residuals:                     117   BIC:                            -569.0
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0033      0.002      1.446      0.151      -0.001       0.008
+MKT             0.9666      0.042     22.864      0.000       0.883       1.050
+MKT_squared    -1.0603      0.484     -2.190      0.031      -2.019      -0.101
+==============================================================================
+Omnibus:                       14.006   Durbin-Watson:                   2.316
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               27.748
+Skew:                          -0.449   Prob(JB):                     9.43e-07
+Kurtosis:                       5.178   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.826
+Model:                            OLS   Adj. R-squared:                  0.823
+Method:                 Least Squares   F-statistic:                     192.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           9.22e-38
+Time:                        01:17:05   Log-Likelihood:                 291.68
+No. Observations:                 120   AIC:                            -577.4
+Df Residuals:                     117   BIC:                            -569.0
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0033      0.002      1.884      0.062      -0.000       0.007
+MKT             0.9666      0.056     17.339      0.000       0.856       1.077
+MKT_squared    -1.0603      0.790     -1.341      0.182      -2.626       0.505
+==============================================================================
+Omnibus:                       14.006   Durbin-Watson:                   2.316
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               27.748
+Skew:                          -0.449   Prob(JB):                     9.43e-07
+Kurtosis:                       5.178   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Nippon India Large Cap Fund - Direct Plan - Growth Option | FF4
+excess_return = (0.00300862) + (0.91835694)*MKT + (-0.04414451)*SMB + (0.05220655)*HML + (-0.22448990)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.855
+Model:                            OLS   Adj. R-squared:                  0.849
+Method:                 Least Squares   F-statistic:                     168.9
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.62e-47
+Time:                        01:17:05   Log-Likelihood:                 302.58
+No. Observations:                 120   AIC:                            -595.2
+Df Residuals:                     115   BIC:                            -581.2
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0030      0.002      1.526      0.130      -0.001       0.007
+MKT            0.9184      0.047     19.709      0.000       0.826       1.011
+SMB           -0.0441      0.047     -0.935      0.352      -0.138       0.049
+HML            0.0522      0.048      1.096      0.275      -0.042       0.147
+WML           -0.2245      0.048     -4.667      0.000      -0.320      -0.129
+==============================================================================
+Omnibus:                       13.182   Durbin-Watson:                   2.145
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               14.750
+Skew:                          -0.698   Prob(JB):                     0.000627
+Kurtosis:                       4.000   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.855
+Model:                            OLS   Adj. R-squared:                  0.849
+Method:                 Least Squares   F-statistic:                     106.2
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.15e-37
+Time:                        01:17:05   Log-Likelihood:                 302.58
+No. Observations:                 120   AIC:                            -595.2
+Df Residuals:                     115   BIC:                            -581.2
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0030      0.002      1.469      0.145      -0.001       0.007
+MKT            0.9184      0.052     17.727      0.000       0.816       1.021
+SMB           -0.0441      0.055     -0.801      0.425      -0.153       0.065
+HML            0.0522      0.056      0.926      0.356      -0.059       0.164
+WML           -0.2245      0.052     -4.288      0.000      -0.328      -0.121
+==============================================================================
+Omnibus:                       13.182   Durbin-Watson:                   2.145
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               14.750
+Skew:                          -0.698   Prob(JB):                     0.000627
+Kurtosis:                       4.000   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Kotak Large Cap Fund - Direct Plan - Growth | CAPM
+excess_return = (0.00029120) + (0.90251667)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.881
+Model:                            OLS   Adj. R-squared:                  0.880
+Method:                 Least Squares   F-statistic:                     873.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.24e-56
+Time:                        01:17:05   Log-Likelihood:                 328.93
+No. Observations:                 120   AIC:                            -653.9
+Df Residuals:                     118   BIC:                            -648.3
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0003      0.001      0.199      0.842      -0.003       0.003
+MKT            0.9025      0.031     29.556      0.000       0.842       0.963
+==============================================================================
+Omnibus:                        8.366   Durbin-Watson:                   2.069
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):               11.765
+Skew:                          -0.340   Prob(JB):                      0.00279
+Kurtosis:                       4.375   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.881
+Model:                            OLS   Adj. R-squared:                  0.880
+Method:                 Least Squares   F-statistic:                     260.1
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.29e-31
+Time:                        01:17:05   Log-Likelihood:                 328.93
+No. Observations:                 120   AIC:                            -653.9
+Df Residuals:                     118   BIC:                            -648.3
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0003      0.002      0.167      0.867      -0.003       0.004
+MKT            0.9025      0.056     16.126      0.000       0.792       1.013
+==============================================================================
+Omnibus:                        8.366   Durbin-Watson:                   2.069
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):               11.765
+Skew:                          -0.340   Prob(JB):                      0.00279
+Kurtosis:                       4.375   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Kotak Large Cap Fund - Direct Plan - Growth | TM
+excess_return = (0.00219369) + (0.89247266)*MKT + (-0.79500808)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.886
+Model:                            OLS   Adj. R-squared:                  0.884
+Method:                 Least Squares   F-statistic:                     455.1
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.41e-56
+Time:                        01:17:05   Log-Likelihood:                 331.56
+No. Observations:                 120   AIC:                            -657.1
+Df Residuals:                     117   BIC:                            -648.8
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0022      0.002      1.323      0.188      -0.001       0.005
+MKT             0.8925      0.030     29.435      0.000       0.832       0.953
+MKT_squared    -0.7950      0.347     -2.289      0.024      -1.483      -0.107
+==============================================================================
+Omnibus:                        0.513   Durbin-Watson:                   2.178
+Prob(Omnibus):                  0.774   Jarque-Bera (JB):                0.200
+Skew:                           0.059   Prob(JB):                        0.905
+Kurtosis:                       3.161   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.886
+Model:                            OLS   Adj. R-squared:                  0.884
+Method:                 Least Squares   F-statistic:                     261.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.69e-44
+Time:                        01:17:05   Log-Likelihood:                 331.56
+No. Observations:                 120   AIC:                            -657.1
+Df Residuals:                     117   BIC:                            -648.8
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0022      0.002      1.445      0.151      -0.001       0.005
+MKT             0.8925      0.044     20.448      0.000       0.806       0.979
+MKT_squared    -0.7950      0.522     -1.523      0.130      -1.829       0.239
+==============================================================================
+Omnibus:                        0.513   Durbin-Watson:                   2.178
+Prob(Omnibus):                  0.774   Jarque-Bera (JB):                0.200
+Skew:                           0.059   Prob(JB):                        0.905
+Kurtosis:                       3.161   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Kotak Large Cap Fund - Direct Plan - Growth | FF4
+excess_return = (0.00234357) + (0.93001301)*MKT + (-0.08789134)*SMB + (-0.08003690)*HML + (-0.17781516)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.908
+Model:                            OLS   Adj. R-squared:                  0.904
+Method:                 Least Squares   F-statistic:                     282.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.75e-58
+Time:                        01:17:05   Log-Likelihood:                 344.14
+No. Observations:                 120   AIC:                            -678.3
+Df Residuals:                     115   BIC:                            -664.3
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0023      0.001      1.681      0.096      -0.000       0.005
+MKT            0.9300      0.033     28.218      0.000       0.865       0.995
+SMB           -0.0879      0.033     -2.632      0.010      -0.154      -0.022
+HML           -0.0800      0.034     -2.375      0.019      -0.147      -0.013
+WML           -0.1778      0.034     -5.226      0.000      -0.245      -0.110
+==============================================================================
+Omnibus:                        8.399   Durbin-Watson:                   2.184
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):                9.411
+Skew:                          -0.453   Prob(JB):                      0.00904
+Kurtosis:                       4.030   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.908
+Model:                            OLS   Adj. R-squared:                  0.904
+Method:                 Least Squares   F-statistic:                     207.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.20e-51
+Time:                        01:17:05   Log-Likelihood:                 344.14
+No. Observations:                 120   AIC:                            -678.3
+Df Residuals:                     115   BIC:                            -664.3
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0023      0.001      1.705      0.091      -0.000       0.005
+MKT            0.9300      0.037     25.146      0.000       0.857       1.003
+SMB           -0.0879      0.039     -2.280      0.024      -0.164      -0.012
+HML           -0.0800      0.030     -2.676      0.009      -0.139      -0.021
+WML           -0.1778      0.032     -5.590      0.000      -0.241      -0.115
+==============================================================================
+Omnibus:                        8.399   Durbin-Watson:                   2.184
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):                9.411
+Skew:                          -0.453   Prob(JB):                      0.00904
+Kurtosis:                       4.030   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Mirae Asset Large Cap Fund - Direct Plan - Growth | CAPM
+excess_return = (0.00040811) + (0.90626575)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.873
+Model:                            OLS   Adj. R-squared:                  0.872
+Method:                 Least Squares   F-statistic:                     810.2
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.10e-54
+Time:                        01:17:05   Log-Likelihood:                 323.92
+No. Observations:                 120   AIC:                            -643.8
+Df Residuals:                     118   BIC:                            -638.3
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0004      0.002      0.268      0.789      -0.003       0.003
+MKT            0.9063      0.032     28.465      0.000       0.843       0.969
+==============================================================================
+Omnibus:                       13.569   Durbin-Watson:                   1.983
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               19.804
+Skew:                          -0.567   Prob(JB):                     5.01e-05
+Kurtosis:                       4.636   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.873
+Model:                            OLS   Adj. R-squared:                  0.872
+Method:                 Least Squares   F-statistic:                     195.3
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           8.76e-27
+Time:                        01:17:05   Log-Likelihood:                 323.92
+No. Observations:                 120   AIC:                            -643.8
+Df Residuals:                     118   BIC:                            -638.3
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0004      0.002      0.214      0.831      -0.003       0.004
+MKT            0.9063      0.065     13.976      0.000       0.778       1.035
+==============================================================================
+Omnibus:                       13.569   Durbin-Watson:                   1.983
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               19.804
+Skew:                          -0.567   Prob(JB):                     5.01e-05
+Kurtosis:                       4.636   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Mirae Asset Large Cap Fund - Direct Plan - Growth | TM
+excess_return = (0.00221684) + (0.89671668)*MKT + (-0.75583195)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.877
+Model:                            OLS   Adj. R-squared:                  0.875
+Method:                 Least Squares   F-statistic:                     418.7
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.73e-54
+Time:                        01:17:05   Log-Likelihood:                 326.10
+No. Observations:                 120   AIC:                            -646.2
+Df Residuals:                     117   BIC:                            -637.8
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0022      0.002      1.278      0.204      -0.001       0.006
+MKT             0.8967      0.032     28.258      0.000       0.834       0.960
+MKT_squared    -0.7558      0.363     -2.080      0.040      -1.476      -0.036
+==============================================================================
+Omnibus:                        1.297   Durbin-Watson:                   2.086
+Prob(Omnibus):                  0.523   Jarque-Bera (JB):                0.827
+Skew:                          -0.126   Prob(JB):                        0.661
+Kurtosis:                       3.319   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.877
+Model:                            OLS   Adj. R-squared:                  0.875
+Method:                 Least Squares   F-statistic:                     184.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.23e-37
+Time:                        01:17:05   Log-Likelihood:                 326.10
+No. Observations:                 120   AIC:                            -646.2
+Df Residuals:                     117   BIC:                            -637.8
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0022      0.002      1.382      0.170      -0.001       0.005
+MKT             0.8967      0.053     16.965      0.000       0.792       1.001
+MKT_squared    -0.7558      0.567     -1.333      0.185      -1.879       0.367
+==============================================================================
+Omnibus:                        1.297   Durbin-Watson:                   2.086
+Prob(Omnibus):                  0.523   Jarque-Bera (JB):                0.827
+Skew:                          -0.126   Prob(JB):                        0.661
+Kurtosis:                       3.319   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Mirae Asset Large Cap Fund - Direct Plan - Growth | FF4
+excess_return = (0.00232532) + (0.90750199)*MKT + (-0.05626931)*SMB + (-0.04320656)*HML + (-0.16769183)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.893
+Model:                            OLS   Adj. R-squared:                  0.890
+Method:                 Least Squares   F-statistic:                     240.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           6.97e-55
+Time:                        01:17:05   Log-Likelihood:                 334.42
+No. Observations:                 120   AIC:                            -658.8
+Df Residuals:                     115   BIC:                            -644.9
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0023      0.002      1.538      0.127      -0.001       0.005
+MKT            0.9075      0.036     25.393      0.000       0.837       0.978
+SMB           -0.0563      0.036     -1.554      0.123      -0.128       0.015
+HML           -0.0432      0.037     -1.182      0.239      -0.116       0.029
+WML           -0.1677      0.037     -4.545      0.000      -0.241      -0.095
+==============================================================================
+Omnibus:                       10.670   Durbin-Watson:                   2.084
+Prob(Omnibus):                  0.005   Jarque-Bera (JB):               12.051
+Skew:                          -0.566   Prob(JB):                      0.00242
+Kurtosis:                       4.063   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.893
+Model:                            OLS   Adj. R-squared:                  0.890
+Method:                 Least Squares   F-statistic:                     140.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.61e-43
+Time:                        01:17:05   Log-Likelihood:                 334.42
+No. Observations:                 120   AIC:                            -658.8
+Df Residuals:                     115   BIC:                            -644.9
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0023      0.001      1.575      0.118      -0.001       0.005
+MKT            0.9075      0.044     20.413      0.000       0.819       0.996
+SMB           -0.0563      0.039     -1.428      0.156      -0.134       0.022
+HML           -0.0432      0.032     -1.364      0.175      -0.106       0.020
+WML           -0.1677      0.037     -4.495      0.000      -0.242      -0.094
+==============================================================================
+Omnibus:                       10.670   Durbin-Watson:                   2.084
+Prob(Omnibus):                  0.005   Jarque-Bera (JB):               12.051
+Skew:                          -0.566   Prob(JB):                      0.00242
+Kurtosis:                       4.063   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Canara Robeco Large Cap Fund - Direct Plan - GROWTH OPTION | CAPM
+excess_return = (0.00149724) + (0.83937109)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.849
+Model:                            OLS   Adj. R-squared:                  0.848
+Method:                 Least Squares   F-statistic:                     663.3
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.91e-50
+Time:                        01:17:05   Log-Likelihood:                 321.12
+No. Observations:                 120   AIC:                            -638.2
+Df Residuals:                     118   BIC:                            -632.7
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0015      0.002      0.961      0.339      -0.002       0.005
+MKT            0.8394      0.033     25.755      0.000       0.775       0.904
+==============================================================================
+Omnibus:                        0.909   Durbin-Watson:                   2.102
+Prob(Omnibus):                  0.635   Jarque-Bera (JB):                0.994
+Skew:                          -0.196   Prob(JB):                        0.608
+Kurtosis:                       2.787   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.849
+Model:                            OLS   Adj. R-squared:                  0.848
+Method:                 Least Squares   F-statistic:                     334.2
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.22e-36
+Time:                        01:17:05   Log-Likelihood:                 321.12
+No. Observations:                 120   AIC:                            -638.2
+Df Residuals:                     118   BIC:                            -632.7
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0015      0.002      0.924      0.357      -0.002       0.005
+MKT            0.8394      0.046     18.280      0.000       0.748       0.930
+==============================================================================
+Omnibus:                        0.909   Durbin-Watson:                   2.102
+Prob(Omnibus):                  0.635   Jarque-Bera (JB):                0.994
+Skew:                          -0.196   Prob(JB):                        0.608
+Kurtosis:                       2.787   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Canara Robeco Large Cap Fund - Direct Plan - GROWTH OPTION | TM
+excess_return = (0.00255942) + (0.83376339)*MKT + (-0.44386361)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.851
+Model:                            OLS   Adj. R-squared:                  0.848
+Method:                 Least Squares   F-statistic:                     333.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.73e-49
+Time:                        01:17:05   Log-Likelihood:                 321.83
+No. Observations:                 120   AIC:                            -637.7
+Df Residuals:                     117   BIC:                            -629.3
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0026      0.002      1.424      0.157      -0.001       0.006
+MKT             0.8338      0.033     25.355      0.000       0.769       0.899
+MKT_squared    -0.4439      0.377     -1.179      0.241      -1.190       0.302
+==============================================================================
+Omnibus:                        0.875   Durbin-Watson:                   2.133
+Prob(Omnibus):                  0.646   Jarque-Bera (JB):                0.925
+Skew:                          -0.083   Prob(JB):                        0.630
+Kurtosis:                       2.603   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.851
+Model:                            OLS   Adj. R-squared:                  0.848
+Method:                 Least Squares   F-statistic:                     215.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.47e-40
+Time:                        01:17:05   Log-Likelihood:                 321.83
+No. Observations:                 120   AIC:                            -637.7
+Df Residuals:                     117   BIC:                            -629.3
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0026      0.002      1.464      0.146      -0.001       0.006
+MKT             0.8338      0.041     20.448      0.000       0.753       0.915
+MKT_squared    -0.4439      0.449     -0.989      0.325      -1.333       0.445
+==============================================================================
+Omnibus:                        0.875   Durbin-Watson:                   2.133
+Prob(Omnibus):                  0.646   Jarque-Bera (JB):                0.925
+Skew:                          -0.083   Prob(JB):                        0.630
+Kurtosis:                       2.603   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+Canara Robeco Large Cap Fund - Direct Plan - GROWTH OPTION | FF4
+excess_return = (0.00297372) + (0.87678851)*MKT + (-0.08503367)*SMB + (-0.07893257)*HML + (-0.12867968)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.868
+Model:                            OLS   Adj. R-squared:                  0.864
+Method:                 Least Squares   F-statistic:                     189.3
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.30e-49
+Time:                        01:17:05   Log-Likelihood:                 329.26
+No. Observations:                 120   AIC:                            -648.5
+Df Residuals:                     115   BIC:                            -634.6
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0030      0.002      1.884      0.062      -0.000       0.006
+MKT            0.8768      0.037     23.501      0.000       0.803       0.951
+SMB           -0.0850      0.038     -2.250      0.026      -0.160      -0.010
+HML           -0.0789      0.038     -2.069      0.041      -0.154      -0.003
+WML           -0.1287      0.039     -3.341      0.001      -0.205      -0.052
+==============================================================================
+Omnibus:                        1.223   Durbin-Watson:                   2.182
+Prob(Omnibus):                  0.543   Jarque-Bera (JB):                1.302
+Skew:                          -0.226   Prob(JB):                        0.522
+Kurtosis:                       2.762   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.868
+Model:                            OLS   Adj. R-squared:                  0.864
+Method:                 Least Squares   F-statistic:                     178.4
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.47e-48
+Time:                        01:17:05   Log-Likelihood:                 329.26
+No. Observations:                 120   AIC:                            -648.5
+Df Residuals:                     115   BIC:                            -634.6
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0030      0.001      2.042      0.043    8.86e-05       0.006
+MKT            0.8768      0.038     23.287      0.000       0.802       0.951
+SMB           -0.0850      0.044     -1.916      0.058      -0.173       0.003
+HML           -0.0789      0.037     -2.106      0.037      -0.153      -0.005
+WML           -0.1287      0.036     -3.547      0.001      -0.201      -0.057
+==============================================================================
+Omnibus:                        1.223   Durbin-Watson:                   2.182
+Prob(Omnibus):                  0.543   Jarque-Bera (JB):                1.302
+Skew:                          -0.226   Prob(JB):                        0.522
+Kurtosis:                       2.762   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+UTI - Large Cap Fund - Direct Plan - Growth | CAPM
+excess_return = (-0.00041167) + (0.87063105)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.861
+Model:                            OLS   Adj. R-squared:                  0.860
+Method:                 Least Squares   F-statistic:                     732.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.90e-52
+Time:                        01:17:05   Log-Likelihood:                 322.70
+No. Observations:                 120   AIC:                            -641.4
+Df Residuals:                     118   BIC:                            -635.8
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0004      0.002     -0.268      0.789      -0.003       0.003
+MKT            0.8706      0.032     27.069      0.000       0.807       0.934
+==============================================================================
+Omnibus:                        8.221   Durbin-Watson:                   2.182
+Prob(Omnibus):                  0.016   Jarque-Bera (JB):               14.225
+Skew:                          -0.218   Prob(JB):                     0.000815
+Kurtosis:                       4.630   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.861
+Model:                            OLS   Adj. R-squared:                  0.860
+Method:                 Least Squares   F-statistic:                     210.0
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           5.86e-28
+Time:                        01:17:05   Log-Likelihood:                 322.70
+No. Observations:                 120   AIC:                            -641.4
+Df Residuals:                     118   BIC:                            -635.8
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0004      0.002     -0.247      0.806      -0.004       0.003
+MKT            0.8706      0.060     14.490      0.000       0.752       0.990
+==============================================================================
+Omnibus:                        8.221   Durbin-Watson:                   2.182
+Prob(Omnibus):                  0.016   Jarque-Bera (JB):               14.225
+Skew:                          -0.218   Prob(JB):                     0.000815
+Kurtosis:                       4.630   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+UTI - Large Cap Fund - Direct Plan - Growth | TM
+excess_return = (0.00103194) + (0.86300960)*MKT + (-0.60325630)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.864
+Model:                            OLS   Adj. R-squared:                  0.862
+Method:                 Least Squares   F-statistic:                     372.9
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           1.74e-51
+Time:                        01:17:05   Log-Likelihood:                 324.05
+No. Observations:                 120   AIC:                            -642.1
+Df Residuals:                     117   BIC:                            -633.7
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0010      0.002      0.585      0.560      -0.002       0.005
+MKT             0.8630      0.032     26.736      0.000       0.799       0.927
+MKT_squared    -0.6033      0.370     -1.632      0.105      -1.335       0.129
+==============================================================================
+Omnibus:                        4.243   Durbin-Watson:                   2.239
+Prob(Omnibus):                  0.120   Jarque-Bera (JB):                5.211
+Skew:                           0.096   Prob(JB):                       0.0739
+Kurtosis:                       4.003   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.864
+Model:                            OLS   Adj. R-squared:                  0.862
+Method:                 Least Squares   F-statistic:                     186.5
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.11e-37
+Time:                        01:17:05   Log-Likelihood:                 324.05
+No. Observations:                 120   AIC:                            -642.1
+Df Residuals:                     117   BIC:                            -633.7
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0010      0.002      0.687      0.494      -0.002       0.004
+MKT             0.8630      0.050     17.157      0.000       0.763       0.963
+MKT_squared    -0.6033      0.562     -1.073      0.286      -1.717       0.511
+==============================================================================
+Omnibus:                        4.243   Durbin-Watson:                   2.239
+Prob(Omnibus):                  0.120   Jarque-Bera (JB):                5.211
+Skew:                           0.096   Prob(JB):                       0.0739
+Kurtosis:                       4.003   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+UTI - Large Cap Fund - Direct Plan - Growth | FF4
+excess_return = (0.00169910) + (0.90143806)*MKT + (-0.08896297)*SMB + (-0.08740498)*HML + (-0.18024889)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.890
+Model:                            OLS   Adj. R-squared:                  0.887
+Method:                 Least Squares   F-statistic:                     233.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.16e-54
+Time:                        01:17:05   Log-Likelihood:                 336.85
+No. Observations:                 120   AIC:                            -663.7
+Df Residuals:                     115   BIC:                            -649.8
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0017      0.001      1.147      0.254      -0.001       0.005
+MKT            0.9014      0.035     25.739      0.000       0.832       0.971
+SMB           -0.0890      0.035     -2.507      0.014      -0.159      -0.019
+HML           -0.0874      0.036     -2.441      0.016      -0.158      -0.016
+WML           -0.1802      0.036     -4.985      0.000      -0.252      -0.109
+==============================================================================
+Omnibus:                        8.429   Durbin-Watson:                   2.221
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):               11.479
+Skew:                          -0.359   Prob(JB):                      0.00322
+Kurtosis:                       4.335   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.890
+Model:                            OLS   Adj. R-squared:                  0.887
+Method:                 Least Squares   F-statistic:                     139.3
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           3.98e-43
+Time:                        01:17:05   Log-Likelihood:                 336.85
+No. Observations:                 120   AIC:                            -663.7
+Df Residuals:                     115   BIC:                            -649.8
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0017      0.001      1.244      0.216      -0.001       0.004
+MKT            0.9014      0.043     20.730      0.000       0.815       0.988
+SMB           -0.0890      0.041     -2.192      0.030      -0.169      -0.009
+HML           -0.0874      0.037     -2.390      0.018      -0.160      -0.015
+WML           -0.1802      0.041     -4.374      0.000      -0.262      -0.099
+==============================================================================
+Omnibus:                        8.429   Durbin-Watson:                   2.221
+Prob(Omnibus):                  0.015   Jarque-Bera (JB):               11.479
+Skew:                          -0.359   Prob(JB):                      0.00322
+Kurtosis:                       4.335   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+DSP Large Cap Fund - Direct Plan - Growth | CAPM
+excess_return = (-0.00101918) + (0.95066686)*MKT
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.810
+Model:                            OLS   Adj. R-squared:                  0.808
+Method:                 Least Squares   F-statistic:                     501.7
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.58e-44
+Time:                        01:17:05   Log-Likelihood:                 289.42
+No. Observations:                 120   AIC:                            -574.8
+Df Residuals:                     118   BIC:                            -569.3
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0010      0.002     -0.502      0.616      -0.005       0.003
+MKT            0.9507      0.042     22.399      0.000       0.867       1.035
+==============================================================================
+Omnibus:                       12.187   Durbin-Watson:                   1.951
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               27.399
+Skew:                          -0.301   Prob(JB):                     1.12e-06
+Kurtosis:                       5.262   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.810
+Model:                            OLS   Adj. R-squared:                  0.808
+Method:                 Least Squares   F-statistic:                     114.2
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.72e-19
+Time:                        01:17:05   Log-Likelihood:                 289.42
+No. Observations:                 120   AIC:                            -574.8
+Df Residuals:                     118   BIC:                            -569.3
+Df Model:                           1                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.0010      0.002     -0.411      0.682      -0.006       0.004
+MKT            0.9507      0.089     10.685      0.000       0.774       1.127
+==============================================================================
+Omnibus:                       12.187   Durbin-Watson:                   1.951
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               27.399
+Skew:                          -0.301   Prob(JB):                     1.12e-06
+Kurtosis:                       5.262   Cond. No.                         21.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+DSP Large Cap Fund - Direct Plan - Growth | TM
+excess_return = (0.00174392) + (0.93607932)*MKT + (-1.15463997)*MKT_squared
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.818
+Model:                            OLS   Adj. R-squared:                  0.815
+Method:                 Least Squares   F-statistic:                     263.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.41e-44
+Time:                        01:17:05   Log-Likelihood:                 292.30
+No. Observations:                 120   AIC:                            -578.6
+Df Residuals:                     117   BIC:                            -570.2
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0017      0.002      0.758      0.450      -0.003       0.006
+MKT             0.9361      0.042     22.257      0.000       0.853       1.019
+MKT_squared    -1.1546      0.482     -2.397      0.018      -2.109      -0.201
+==============================================================================
+Omnibus:                        4.023   Durbin-Watson:                   2.054
+Prob(Omnibus):                  0.134   Jarque-Bera (JB):                3.452
+Skew:                           0.338   Prob(JB):                        0.178
+Kurtosis:                       3.484   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.818
+Model:                            OLS   Adj. R-squared:                  0.815
+Method:                 Least Squares   F-statistic:                     128.6
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           2.91e-30
+Time:                        01:17:05   Log-Likelihood:                 292.30
+No. Observations:                 120   AIC:                            -578.6
+Df Residuals:                     117   BIC:                            -570.2
+Df Model:                           2                                         
+Covariance Type:                  HAC                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           0.0017      0.002      0.862      0.390      -0.002       0.006
+MKT             0.9361      0.070     13.349      0.000       0.797       1.075
+MKT_squared    -1.1546      0.778     -1.485      0.140      -2.695       0.385
+==============================================================================
+Omnibus:                        4.023   Durbin-Watson:                   2.054
+Prob(Omnibus):                  0.134   Jarque-Bera (JB):                3.452
+Skew:                           0.338   Prob(JB):                        0.178
+Kurtosis:                       3.484   Cond. No.                         246.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction
+
+
+DSP Large Cap Fund - Direct Plan - Growth | FF4
+excess_return = (0.00169236) + (0.94987146)*MKT + (-0.03201932)*SMB + (-0.07781623)*HML + (-0.21038825)*WML
+
+ORDINARY OLS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.835
+Model:                            OLS   Adj. R-squared:                  0.830
+Method:                 Least Squares   F-statistic:                     145.8
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.43e-44
+Time:                        01:17:05   Log-Likelihood:                 298.13
+No. Observations:                 120   AIC:                            -586.3
+Df Residuals:                     115   BIC:                            -572.3
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0017      0.002      0.827      0.410      -0.002       0.006
+MKT            0.9499      0.048     19.643      0.000       0.854       1.046
+SMB           -0.0320      0.049     -0.654      0.515      -0.129       0.065
+HML           -0.0778      0.049     -1.574      0.118      -0.176       0.020
+WML           -0.2104      0.050     -4.214      0.000      -0.309      -0.112
+==============================================================================
+Omnibus:                        7.293   Durbin-Watson:                   2.030
+Prob(Omnibus):                  0.026   Jarque-Bera (JB):                9.538
+Skew:                          -0.314   Prob(JB):                      0.00849
+Kurtosis:                       4.230   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+HAC (three lags; t inference; finite sample correction)
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.835
+Model:                            OLS   Adj. R-squared:                  0.830
+Method:                 Least Squares   F-statistic:                     79.14
+Date:                Tue, 15 Dec 2026   Prob (F-statistic):           4.07e-32
+Time:                        01:17:05   Log-Likelihood:                 298.13
+No. Observations:                 120   AIC:                            -586.3
+Df Residuals:                     115   BIC:                            -572.3
+Df Model:                           4                                         
+Covariance Type:                  HAC                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0017      0.002      0.800      0.426      -0.002       0.006
+MKT            0.9499      0.064     14.794      0.000       0.823       1.077
+SMB           -0.0320      0.053     -0.606      0.546      -0.137       0.073
+HML           -0.0778      0.041     -1.897      0.060      -0.159       0.003
+WML           -0.2104      0.049     -4.253      0.000      -0.308      -0.112
+==============================================================================
+Omnibus:                        7.293   Durbin-Watson:                   2.030
+Prob(Omnibus):                  0.026   Jarque-Bera (JB):                9.538
+Skew:                          -0.314   Prob(JB):                      0.00849
+Kurtosis:                       4.230   Cond. No.                         32.2
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 3 lags and with small sample correction

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "project": {
+    "name": "mutual-fund",
+    "productType": "Academic financial research dashboard",
+    "stack": [
+      "Python",
+      "Streamlit",
+      "Plotly"
+    ]
+  },
+  "sources": {
+    "tokens": [],
+    "components": [],
+    "assets": [],
+    "instructions": []
+  },
+  "design": {
+    "colorMode": "light",
+    "colors": {
+      "navy": "#13243d",
+      "emerald": "#059669",
+      "negative": "#dc5252",
+      "surface": "#f3f6fa"
+    },
+    "typography": {},
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "comfortable"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [
+      "Native Streamlit controls",
+      "Plotly charts"
+    ],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [
+      "Use real computed data",
+      "Visible evidence conventions",
+      "Responsive layouts",
+      "Human approval for AI report"
+    ],
+    "avoid": []
+  },
+  "decisions": [
+    "User brief specifies white/light-gray backgrounds, navy typography and emerald accents."
+  ],
+  "evidence": [
+    "https://21st.dev/community/sites?site=usefathom.com&section=03-section"
+  ],
+  "generatedAt": "2026-12-14T19:39:02.171Z"
+}

@@ -1,0 +1,150 @@
+{
+  "generated_at_utc": "2026-12-14T19:47:10.860140+00:00",
+  "start": "2016-01",
+  "end": "2025-12",
+  "months": 120,
+  "benchmark": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
+  "snapshot_sha256": "fc1ffb4bdd29810728b199075004c0f2a89f82e539e939ae216ba76722c2e295",
+  "source_sha256": {
+    "iima_factors.csv": "c07a12d1c04630c18a7f87a96c91db6a7c4ebfc1e37f888e41fe8469fe234c44",
+    "119598.json": "8cb84a2ec0a51d10c89f071cc9afd7ab2e62e8afabaef1caff999d8c73b9cf40",
+    "119018.json": "7bc6788a7546ca2bbaa55fb28001522099c1c73c7de4c3459f6cdcec4dafc5d5",
+    "120586.json": "245a1cd434199ba0ef3975eab12a1f251899e1e7fcf0ff1f4df98b16a24cd1c6",
+    "120465.json": "b1a7c32169d2d08850c6ea9914c670a85d5e5009c4782bb47964db68a1ebdc27",
+    "118632.json": "965e1e13c580e5c32748d466517f8b4880a755af49eb860301c922e6e5147053",
+    "120152.json": "a1a9826af31c15992cf041409a828e68cd7438c043f180efc6a933c06bde1528",
+    "118825.json": "786943db901a8981b3f12d256277d60694a1cbaed45976d537b03458f500a79c",
+    "118269.json": "b795ac21b04adfc33bd834e4e05516bc03622aa6890c6329e197ef762d14016c",
+    "120656.json": "64063d8e7eafbbf10effb8468c683f3db91d4d7c11098d3047e7fd0e95f96e04",
+    "119250.json": "263d7f6e9c4e7d89b28c0d0e71eda5d7b65edf92d220d3fe059c1b5a157e1ac9",
+    "120716.json": "6007049ec54321b71a472c47dc979ed763ab9e28fd297bc010954a9abe13457f"
+  },
+  "source_provenance": {
+    "118269.source.json": {
+      "url": "https://api.mfapi.in/mf/118269",
+      "downloaded_at": "2026-12-14T19:35:33.258922+00:00",
+      "sha256": "b795ac21b04adfc33bd834e4e05516bc03622aa6890c6329e197ef762d14016c"
+    },
+    "118632.source.json": {
+      "url": "https://api.mfapi.in/mf/118632",
+      "downloaded_at": "2026-12-14T19:35:30.856538+00:00",
+      "sha256": "965e1e13c580e5c32748d466517f8b4880a755af49eb860301c922e6e5147053"
+    },
+    "118825.source.json": {
+      "url": "https://api.mfapi.in/mf/118825",
+      "downloaded_at": "2026-12-14T19:35:32.549585+00:00",
+      "sha256": "786943db901a8981b3f12d256277d60694a1cbaed45976d537b03458f500a79c"
+    },
+    "119018.source.json": {
+      "url": "https://api.mfapi.in/mf/119018",
+      "downloaded_at": "2026-12-14T19:35:29.327362+00:00",
+      "sha256": "7bc6788a7546ca2bbaa55fb28001522099c1c73c7de4c3459f6cdcec4dafc5d5"
+    },
+    "119250.source.json": {
+      "url": "https://api.mfapi.in/mf/119250",
+      "downloaded_at": "2026-12-14T19:35:34.627744+00:00",
+      "sha256": "263d7f6e9c4e7d89b28c0d0e71eda5d7b65edf92d220d3fe059c1b5a157e1ac9"
+    },
+    "119598.source.json": {
+      "url": "https://api.mfapi.in/mf/119598",
+      "downloaded_at": "2026-12-14T19:33:40.041096+00:00",
+      "sha256": "8cb84a2ec0a51d10c89f071cc9afd7ab2e62e8afabaef1caff999d8c73b9cf40"
+    },
+    "120152.source.json": {
+      "url": "https://api.mfapi.in/mf/120152",
+      "downloaded_at": "2026-12-14T19:35:31.739024+00:00",
+      "sha256": "a1a9826af31c15992cf041409a828e68cd7438c043f180efc6a933c06bde1528"
+    },
+    "120465.source.json": {
+      "url": "https://api.mfapi.in/mf/120465",
+      "downloaded_at": "2026-12-14T19:35:30.266973+00:00",
+      "sha256": "b1a7c32169d2d08850c6ea9914c670a85d5e5009c4782bb47964db68a1ebdc27"
+    },
+    "120586.source.json": {
+      "url": "https://api.mfapi.in/mf/120586",
+      "downloaded_at": "2026-12-14T19:35:29.794645+00:00",
+      "sha256": "245a1cd434199ba0ef3975eab12a1f251899e1e7fcf0ff1f4df98b16a24cd1c6"
+    },
+    "120656.source.json": {
+      "url": "https://api.mfapi.in/mf/120656",
+      "downloaded_at": "2026-12-14T19:35:33.969698+00:00",
+      "sha256": "64063d8e7eafbbf10effb8468c683f3db91d4d7c11098d3047e7fd0e95f96e04"
+    },
+    "120716.source.json": {
+      "url": "https://api.mfapi.in/mf/120716",
+      "downloaded_at": "2026-12-14T19:35:35.565673+00:00",
+      "sha256": "6007049ec54321b71a472c47dc979ed763ab9e28fd297bc010954a9abe13457f"
+    },
+    "catalog.source.json": {
+      "url": "https://api.mfapi.in/mf",
+      "downloaded_at": "2026-12-14T19:38:57.773570+00:00",
+      "sha256": "1cb9235dc11ee9883ab798b804a213e70e091bb243ef9bb57f05d7ea136764bc"
+    },
+    "iima_factors.source.json": {
+      "url": "https://faculty.iima.ac.in/iffm/Indian-Fama-French-Momentum/DATA/2025-12_FourFactors_and_Market_Returns_Monthly_SurvivorshipBiasAdjusted.csv",
+      "imported_at_utc": "2026-12-14T19:41:02.551845+00:00",
+      "source": "user-supplied December 2025 CSV",
+      "original_download_date": "unknown",
+      "official_download_verified_at_utc": "2026-12-14T19:41:02.552324+00:00",
+      "byte_identical_to_official_download": true,
+      "sha256": "c07a12d1c04630c18a7f87a96c91db6a7c4ebfc1e37f888e41fe8469fe234c44"
+    }
+  },
+  "factor_source": "https://faculty.iima.ac.in/iffm/Indian-Fama-French-Momentum/DATA/2025-12_FourFactors_and_Market_Returns_Monthly_SurvivorshipBiasAdjusted.csv",
+  "factor_library": "https://faculty.iima.ac.in/iffm/Indian-Fama-French-Momentum/",
+  "factor_audit": {
+    "raw_rows": 387,
+    "invalid_rows": 2,
+    "clean_rows": 385,
+    "raw_columns": [
+      "Date",
+      "SMB",
+      "HML",
+      "WML",
+      "MF",
+      "RF"
+    ],
+    "input_units": "percent per month",
+    "output_units": "decimal per month",
+    "MF_definition": "market excess return; no additional RF subtraction"
+  },
+  "alignment": {
+    "requested_months": 120,
+    "common_months": 120,
+    "excluded_months": [],
+    "missing_by_column": {
+      "SBI Large Cap Fund - Direct Plan - Growth": 0,
+      "HDFC Large Cap Fund - Direct Plan - Growth Option": 0,
+      "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth": 0,
+      "Axis Large Cap Fund - Direct Plan - Growth Option": 0,
+      "Nippon India Large Cap Fund - Direct Plan - Growth Option": 0,
+      "Kotak Large Cap Fund - Direct Plan - Growth": 0,
+      "Mirae Asset Large Cap Fund - Direct Plan - Growth": 0,
+      "Canara Robeco Large Cap Fund - Direct Plan - GROWTH OPTION": 0,
+      "UTI - Large Cap Fund - Direct Plan - Growth": 0,
+      "DSP Large Cap Fund - Direct Plan - Growth": 0,
+      "UTI Nifty 50 Index Fund - Direct Plan - Growth": 0,
+      "SMB": 0,
+      "HML": 0,
+      "WML": 0,
+      "MKT": 0,
+      "RF": 0
+    }
+  },
+  "counts": {
+    "active_funds": 10,
+    "outperform_benchmark": 8,
+    "positive_jensen": 6,
+    "significant_positive_jensen": 0,
+    "significant_positive_ff4": 1,
+    "significant_positive_timing": 0,
+    "expected_positive_two_sided_per_family": 0.25,
+    "expected_positive_one_sided_per_family": 0.5,
+    "expected_positive_two_sided_all_three": 0.75,
+    "expected_any_sign_two_sided_all_three": 1.5,
+    "expected_positive_one_sided_all_three": 1.5,
+    "holm_positive_all_three": 0
+  },
+  "method": "MF / 100 is MKT; excess = NAV return - RF / 100; HAC lag 3, use_correction=True, use_t=True; annual alpha=12*monthly alpha; two-sided p<0.05 plus positive sign; Holm/BH over 30 prespecified primary tests",
+  "factor_input_path": "data/raw/iima_factors.csv"
+}
